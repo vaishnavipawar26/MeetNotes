@@ -1,0 +1,87 @@
+/* Container for the entire page */
+.dashboard-wrapper {
+    background-color: #f8fafc;
+    min-height: 100vh;
+    padding-bottom: 40px;
+    font-family: 'Inter', -apple-system, sans-serif;
+}
+
+/* Main content centering */
+.dashboard-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Flex layout for the two columns */
+.dashboard-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+/* LEFT COLUMN: Media Player Section */
+.left-column {
+    flex: 1.8;
+    position: sticky;
+    top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px; 
+}
+
+.media-card-wrapper {
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    border: 1px solid #f1f5f9;
+    margin-bottom: 10px;
+
+}
+
+/* RIGHT COLUMN: AI Intelligence Panel */
+.right-panel {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Header within the right panel */
+.panel-header {
+    margin-bottom: -10px;
+    padding-left: 5px;
+}
+
+.panel-header h3 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.panel-subtext {
+    margin: 4px 0 0 0;
+    font-size: 0.85rem;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Responsive adjustment for tablets/small laptops */
+@media (max-width: 1024px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+    
+    .left-column {
+        position: static;
+        width: 100%;
+    }
+    
+    .right-panel {
+        width: 100%;
+    }
+}

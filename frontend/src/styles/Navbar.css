@@ -1,0 +1,48 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e1e2f;
+    color: white;
+}
+
+.navbar-logo p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 40px;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-right: 40px;
+}
+
+.nav-link {
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.nav-link:hover {
+    color: #6c63ff;
+}
+
+.transcribe-btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #6c63ff;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.transcribe-btn:hover {
+    background-color: #5147e6;
+}
+
+.transcribe-btn:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}

@@ -1,0 +1,136 @@
+/* .right-panel{
+    width: 30%;
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.result-card{
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.download-btn{
+    padding: 6px 12px;
+    border: none;
+    background-color: #6c63ff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.download-btn:hover{
+    background-color: #4e47d6;
+}
+
+.mic{
+    color: #4e47d6;
+} */
+
+
+
+
+.transcript-card {
+    transition: all 0.3s ease;
+}
+
+.header-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.title-text {
+    font-size: 18px;
+    color: #1e293b;
+}
+
+/* Mic Wrapper & Pulse Animation */
+.mic-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mic-icon {
+    color: #6366f1;
+    z-index: 2;
+}
+
+.pulse-ring {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: rgba(99, 102, 241, 0.2);
+    border-radius: 50%;
+    animation: pulse-animation 2s infinite;
+}
+
+@keyframes pulse-animation {
+    0% { transform: scale(0.5); opacity: 1; }
+    100% { transform: scale(1.5); opacity: 0; }
+}
+
+/* Scroll Viewport */
+.transcript-viewport {
+    background-color: #fafafa;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    height: 150px; /* Aligned with your summary height */
+    overflow-y: auto;
+    border-radius: 12px;
+}
+
+.transcript-body {
+    line-height: 1.6;
+    font-size: 15px;
+    white-space: pre-wrap;
+}
+
+.final-text {
+    color: #334155;
+}
+
+.interim-text {
+    color: #94a3b8;
+    font-style: italic;
+    margin-left: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.live-icon {
+    color: #6366f1;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+.placeholder-text {
+    color: #cbd5e1;
+    text-align: center;
+    margin-top: 50px;
+    font-size: 14px;
+}
+
+/* Button override to match summary theme if desired */
+.download-btn {
+    padding: 6px 14px;
+    font-weight: 500;
+    font-size: 13px;
+}
