@@ -1,4 +1,4 @@
-# MeetNote – AI Powered Meeting Assistant 🎤
+# AI-Powered Video Summarizer 🎤
 
 MeetNote is an AI-powered web application that helps users **record meetings, generate real-time transcripts, and automatically create summaries**.
 
